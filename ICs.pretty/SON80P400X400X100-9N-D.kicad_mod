@@ -1,0 +1,233 @@
+(footprint "SON80P400X400X100-9N-D"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "PG-VDSON-8-4")
+	(tags "Integrated Circuit")
+	(property "Reference" "IC**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "c79f2617-866f-4439-b2d0-f23372122a10")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "SON80P400X400X100-9N-D"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "136920d9-2b79-4dd9-80e3-ff7485f4ec79")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/24/49/infineon-2edl8x2x-datasheet-en.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "be38cc69-6f58-4257-a19f-6bb341d1bec1")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "Gate Drivers LEVEL SHIFT DRIVER"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6bb4396a-b5ce-44a3-8b80-1e9557382729")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_circle
+		(center -2.375 -1.875)
+		(end -2.375 -1.75)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "614d9a62-ac05-4708-a388-d8ec3b41bb33")
+	)
+	(fp_line
+		(start -2.625 -2.25)
+		(end 2.625 -2.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "40e73efe-d2ad-4af6-a5a0-8738410229fa")
+	)
+	(fp_line
+		(start -2.625 2.25)
+		(end -2.625 -2.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "a5c89f4d-079e-4310-b9da-370e43b53801")
+	)
+	(fp_line
+		(start 2.625 -2.25)
+		(end 2.625 2.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "cfac2fd8-7fe0-4452-acbd-a0de9a14f52f")
+	)
+	(fp_line
+		(start 2.625 2.25)
+		(end -2.625 2.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "53d92ee7-9759-4c44-bc66-1286c9943709")
+	)
+	(fp_line
+		(start -2 -2)
+		(end 2 -2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "96439c1f-d176-497e-b069-7195c767a1ae")
+	)
+	(fp_line
+		(start -2 -1)
+		(end -1 -2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c1f23de1-beca-4733-9bde-ed8924d4e235")
+	)
+	(fp_line
+		(start -2 2)
+		(end -2 -2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "fe9a3c25-d238-4ca7-b2c2-3ae0df8936cb")
+	)
+	(fp_line
+		(start 2 -2)
+		(end 2 2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "eba0e479-e6f9-495b-b344-b2bc1a30e50b")
+	)
+	(fp_line
+		(start 2 2)
+		(end -2 2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "dde443be-acc8-4436-9baf-fefccd34506d")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "8db34bcc-9529-4736-a880-f4b3fcce78c2")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -1.95 -1.2 90)
+		(size 0.35 0.85)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "b088878d-baf6-4c07-96c5-dd04a46e2fe1")
+	)
+	(pad "2" smd rect
+		(at -1.95 -0.4 90)
+		(size 0.35 0.85)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "a3e33685-567e-46b0-8b17-42b0909ec607")
+	)
+	(pad "3" smd rect
+		(at -1.95 0.4 90)
+		(size 0.35 0.85)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "9d75c569-6ae3-4321-9e4d-85869f7d3793")
+	)
+	(pad "4" smd rect
+		(at -1.95 1.2 90)
+		(size 0.35 0.85)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "29aece66-db2c-4865-9d02-009c1e7c3f7a")
+	)
+	(pad "5" smd rect
+		(at 1.95 1.2 90)
+		(size 0.35 0.85)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "a1d17c68-85ad-49c2-ae7f-a2456d58f1eb")
+	)
+	(pad "6" smd rect
+		(at 1.95 0.4 90)
+		(size 0.35 0.85)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "48832962-7a2d-42fd-9a35-5b74e820332a")
+	)
+	(pad "7" smd rect
+		(at 1.95 -0.4 90)
+		(size 0.35 0.85)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "16938c71-38a2-46b5-bb86-ad3e1ecd2d05")
+	)
+	(pad "8" smd rect
+		(at 1.95 -1.2 90)
+		(size 0.35 0.85)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "d1b95a79-605d-454a-b4f6-e5073496d9ca")
+	)
+	(pad "9" smd rect
+		(at 0 0)
+		(size 2.55 3.48)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "6e86a50f-7a0c-48d0-8426-96e31e520534")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/KiCad_Library/ICs.3dmodels/2EDL8124GXUMA1.stp"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
